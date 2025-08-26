@@ -1,0 +1,303 @@
+@import url('https://fonts.googleapis.com/css2?family=Boldonse&family=Geologica:wght@100..900&family=Mozilla+Text:wght@200..700&family=Playwrite+HU:wght@100..400&family=Poppins:wght@300;400;600;700&family=Public+Sans:ital,wght@0,100..900;1,100..900&family=Roboto:ital,wght@0,100..900;1,100..900&family=Wix+Madefor+Display:wght@400..800&display=swap');
+
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    font-family: "Wix Madefor Display";
+    /* font-weight: bold; */
+    font-size: 20px;
+    
+}
+
+
+
+body{
+    height: 80vh;
+    background-color: rgb(215, 212, 207);
+    background: cover;
+    overflow-y: hidden;
+    /* overflow-x: hidden; */
+}
+
+p{
+    font-size: 15px;
+    font-weight: bolder;
+    text-align: center;
+    margin-top: 30px;
+    word-spacing: 3px;
+    color:  rgb(20, 67, 131);
+    /* letter-spacing: 2px; */
+}
+
+.contanier input{
+    align-items: last baseline;
+    justify-content: space-around;
+    text-align: right;
+    width: 100%;
+    height: 50px;
+    padding-right: 10px;
+    margin-top: 50px;
+    margin-bottom: 10px;
+    border: none;
+    background-color: transparent;
+    outline: none;
+    font-size: 30px;
+    font-weight: bold;
+
+}
+
+.contanier{
+    background: rgba(244, 242, 242, 0.663);
+    backdrop-filter: blur(10px);
+    /* align-items: center; */
+    /* justify-content: space-around; */
+    margin: 100px 570px 0px 600px;
+    border-radius: 50px;
+    padding-left: 32px;
+    padding-right: 30px;
+    padding-bottom: 50px;
+    padding-top: 20px;
+}
+
+.contanier button{
+    background: white;
+    border: none;
+    box-shadow: inset 0px 0px 3px 2px rgba(218, 215, 215, 0.784) ;
+    cursor: pointer;
+}
+
+.contanier button:active{
+    transform: scale(0.99);
+}
+
+.contanier button:hover{
+    background: rgb(247, 245, 245);
+}
+
+.contanier .color{
+    background: rgb(33, 112, 224);
+    box-shadow: inset 0px 0px 3px 2px rgba(23, 85, 171, 0.625) ;
+    color: white;
+}
+.contanier .color:hover{
+    background:  rgb(27, 92, 183);
+    box-shadow: inset 0px 0px 3px 2px rgba(19, 70, 141, 0.784) ;
+    color: white;
+}
+
+.btn1 button {
+    display: inline;
+    align-items: center;
+    justify-content: space-between;
+    border-radius: 20px;
+    width: 70px;
+    height: 70px;
+    padding: 0% ;
+    margin: 5px 0px 4px 0px;
+     
+    
+}
+
+.btn2 button {
+    display: inline;
+    align-items: center;
+    justify-content: center;
+    border-radius: 20px;
+    width: 70px;
+    height: 70px;
+    padding: 0%;
+    margin: 5px 0px 4px 0px;
+    
+}
+
+.btn3 button {
+    display: inline;
+    align-items: center;
+    justify-content: center;
+    border-radius: 20px;
+    width: 70px;
+    height: 70px;
+    padding: 0%;
+    margin: 5px 0px 4px 0px;
+    
+}
+
+.btn4 button {
+    display: inline;
+    align-items: center;
+    justify-content: center;
+    border-radius: 20px;
+    width: 70px;
+    height: 70px;
+    padding: 0%;
+    margin: 5px 0px 4px 0px;
+}
+
+.btn5 button {
+    display: inline;
+    align-items: center;
+    justify-content: center;
+    border-radius: 20px;
+    width: 70px;
+    height: 70px;
+    padding: 0%;
+    margin: 5px 0px 4px 0px;
+    
+}
+
+.btn5 .num {
+    display: inline;
+    align-items: center;
+    justify-content: center;
+    border-radius: 25px;
+    width: 145px;
+    height: 70px;
+    padding: 0%;
+    margin: 5px 0px 4px 0px;
+    
+}
+
+
+
+
+@media(max-width: 800){
+    p{
+    font-size: 15px;
+    font-weight: bolder;
+    text-align: center;
+    margin-top: 30px;
+    word-spacing: 3px;
+    color:  rgb(20, 67, 131);
+    /* letter-spacing: 2px; */
+}
+
+.contanier input{
+    align-items: last baseline;
+    justify-content: space-around;
+    text-align: right;
+    width: 100%;
+    height: 50px;
+    padding-right: 10px;
+    margin-top: 50px;
+    margin-bottom: 10px;
+    border: none;
+    background-color: transparent;
+    outline: none;
+    font-size: 30px;
+    font-weight: bold;
+
+}
+
+.contanier{
+    background: rgba(244, 242, 242, 0.663);
+    backdrop-filter: blur(10px);
+    /* align-items: center; */
+    /* justify-content: space-around; */
+    margin: 100px 570px 0px 600px;
+    border-radius: 50px;
+    padding-left: 32px;
+    padding-right: 30px;
+    padding-bottom: 50px;
+    padding-top: 20px;
+}
+
+.contanier button{
+    background: white;
+    border: none;
+    box-shadow: inset 0px 0px 3px 2px rgba(218, 215, 215, 0.784) ;
+    cursor: pointer;
+}
+
+.contanier button:active{
+    transform: scale(0.99);
+}
+
+.contanier button:hover{
+    background: rgb(247, 245, 245);
+}
+
+.contanier .color{
+    background: rgb(33, 112, 224);
+    box-shadow: inset 0px 0px 3px 2px rgba(23, 85, 171, 0.625) ;
+    color: white;
+}
+.contanier .color:hover{
+    background:  rgb(27, 92, 183);
+    box-shadow: inset 0px 0px 3px 2px rgba(19, 70, 141, 0.784) ;
+    color: white;
+}
+
+.btn1 button {
+    flex-direction: column-reverse;
+    align-items: center;
+    justify-content: space-between;
+    border-radius: 20px;
+    width: 70px;
+    height: 70px;
+    padding: 0% ;
+    margin: 5px 0px 4px 0px;
+    
+    
+}
+
+.btn2 button {
+    display: inline;
+    align-items: center;
+    justify-content: center;
+    border-radius: 20px;
+    width: 70px;
+    height: 70px;
+    padding: 0%;
+    margin: 5px 0px 4px 0px;
+    
+}
+
+.btn3 button {
+    display: inline;
+    align-items: center;
+    justify-content: center;
+    border-radius: 20px;
+    width: 70px;
+    height: 70px;
+    padding: 0%;
+    margin: 5px 0px 4px 0px;
+    
+}
+
+.btn4 button {
+    display: inline;
+    align-items: center;
+    justify-content: center;
+    border-radius: 20px;
+    width: 70px;
+    height: 70px;
+    padding: 0%;
+    margin: 5px 0px 4px 0px;
+}
+
+.btn5 button {
+    display: inline;
+    align-items: center;
+    justify-content: center;
+    border-radius: 20px;
+    width: 70px;
+    height: 70px;
+    padding: 0%;
+    margin: 5px 0px 4px 0px;
+    
+}
+
+.btn5 .num {
+    display: inline;
+    align-items: center;
+    justify-content: center;
+    border-radius: 25px;
+    width: 145px;
+    height: 70px;
+    padding: 0%;
+    margin: 5px 0px 4px 0px;
+    
+}
+}
+

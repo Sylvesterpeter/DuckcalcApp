@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DuckcalcApp</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="contanier">
+            <input type="text" name="" id="display" readonly>
+    
+        
+        <div class="btn1">
+            <button class="color" onclick="del('del')">del</button>
+            <button class="color" onclick="per('%')">%</button>
+            <button class="color" onclick="clearDisplay('C')">C</button>
+            <button class="color" onclick="buttonKey('/')">/</button>  
+        </div>
+
+        <div class="btn2" >
+           <button onclick="buttonKey('7')">7</button>
+            <button onclick="buttonKey('8')">8</button>
+            <button onclick="buttonKey('9')">9</button>
+            <button class="color" onclick="buttonKey('*')">*</button> 
+        </div>
+
+        <div class="btn3">
+            <button onclick="buttonKey('4')">4</button>
+            <button onclick="buttonKey('5')">5</button>
+            <button onclick="buttonKey('6')">6</button>
+            <button class="color" onclick="buttonKey('-')">-</button>
+        </div>
+
+        <div class="btn4">
+           <button onclick="buttonKey('1')">1</button>
+            <button onclick="buttonKey('2')">2</button>
+            <button onclick="buttonKey('3')">3</button>
+            <button class="color" onclick="buttonKey('+')">+</button>
+        </div>
+
+        <div class="btn5">
+            <button class="num" onclick="buttonKey('0')">0</button>
+            <button class="color" onclick="buttonKey('.')">.</button>
+            <button class="color" onclick="calculate('=')">=</button>
+            
+        </div>
+       
+    </div>
+
+    <p>Duck Calculator</p>
+
+
+    <script src="script.js"></script>
+</body>
+</html>
